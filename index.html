@@ -266,7 +266,7 @@ function render(){
   const mb=document.getElementById('maturity');
   if(!d.matured){
     mb.style.display='block';
-    mb.innerHTML=`⚠ <strong>${pretty(d.ym)} is still maturing.</strong> About ${d.elapsed} of 6 months have elapsed since this cohort's first purchases, so the repeat count (${d.repeats.toLocaleString()}) and rate (${d.rate}%) are incomplete and will rise as more time passes. Fully comparable cohorts run through Jun 2026.`;
+    mb.innerHTML=`⚠ <strong>${pretty(d.ym)} is still maturing.</strong> About ${d.elapsed} of 6 months have elapsed since this cohort's first purchases, so the repeat count (${d.repeats.toLocaleString()}) and rate (${d.rate}%) are incomplete and will rise as more time passes. Fully comparable cohorts run through May 2026.`;
   } else { mb.style.display='none'; }
 
   donut.data.datasets[0].data=[d.repeats,d.norepeat];donut.update();
